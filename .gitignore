@@ -5,3 +5,6 @@
 .venv/
 __pycache__/
 *.py[cod]
+.ipynb_checkpoints/
+/hw01/checkpoints/
+/hw01/.cache/
