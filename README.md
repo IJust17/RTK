@@ -74,3 +74,9 @@ docker run --rm -v "${PWD}/hw02/test_main.py:/app/test_main.py:ro" rtk-hw02 pyth
 
 Для остановки сервиса нажмите Ctrl+C. Если запускали тестовую модель,
 остановите её командой `docker stop rtk-hw02-model`.
+
+## Домашнее задание № 3 · Поиск и генерация ответов на LangChain
+
+[Ноутбук с выводами ячеек](hw03/medical_rag.ipynb) показывает, как искать
+учебные случаи в Russian Medical 10k через BM25 и Qdrant, объединять выдачу
+и получать ответ Qwen с перечнем источников. [Инструкция по запуску](hw03/README.md).
